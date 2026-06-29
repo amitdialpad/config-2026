@@ -58,7 +58,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/4b523a98-9e0e-4b9e-8783-c405ab892602/",
       "hasCaptions": true,
       "captionSample": "Everybody having a good conference so far? Couple of people. I'll let Dylan know there's a couple of people who are having a good time. Today, we're going to be talking about feelings. And as an emotionally repressed British man, this is going to be really tough. So, please stick with me. As Amy mentioned, the talk was",
-      "publishedNote": "AI lets us make more, faster. Luis's question was basically: is more actually better if it all starts looking and feeling the same?\n\nA lot of modern software is technically good but generic: same patterns, same white boxes, same AI bars, same safe defaults. Consistency alone is not creativity.\n\nMy biggest takeaway: if AI saves time, use that extra time for polish, expression, micro-interactions, brand feeling, and the details that make people remember the product.\n\nBrand becomes more important in a sea of sameness. Feeling is not decoration; it is differentiation.\n\nReminder for our work: don't use AI only to move faster. Use it to create space for taste, risk, weirdness, stronger opinions, and better finishing.",
+      "publishedNote": "AI lets us make faster. Luis's question was basically: is more actually better if it all starts looking and feeling the same? A lot of modern software is technically good but generic: same patterns, same white boxes, same AI bars, same safe defaults. Consistency alone is not creativity.\n\nMy biggest takeaway: if AI saves time, use that extra time for craft polish, expression, micro-interactions, brand feeling, and the details that make people remember the product.\nBrand becomes more important in a sea of sameness. Feeling is not decoration; it is differentiation.\n\nSo don't use AI only to move faster. Use it to create space for taste, risk, weirdness, stronger opinions + better finishing.",
+      "publishedRating": 3,
       "myNotes": [
         "Software critique should hold onto how products feel, not only how efficiently they perform.",
         "A product can be technically capable and still feel cold, generic, or flattening.",
@@ -122,7 +123,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/b14b91d9-50d9-4081-a943-51f331a2b4b4/",
       "hasCaptions": true,
       "captionSample": "Hello Config. I'm Nicole. I'm co-founder and chief designer of Let's Jetty. We are a group travel app and our mission is to get the trip out of the group chat. When we first started Let's Jetty, it was my absolute dream. There were no approvals, no constraints. I had no idea who my audience was. I was just building for",
-      "publishedNote": "",
+      "publishedNote": "Brand guidelines should not only document rules. Nicole\u2019s point was that if a brand book only says logo, color, type, spacing, etc., people may follow it perfectly and still make the same answer\nevery time. \n\nThe useful shift is from one fixed expression to a range of expressions. The brand can stay recognizable, but still bend depending on the moment, audience, channel, or emotion.\n\nI liked the J Dilla example: he was not ignoring the system or randomly breaking rules. He understood the grid deeply enough to push parts ahead, let other parts drift, and still make it feel intentional.\n\n\u201cElasticity inside structure.\u201d - Made sense. \n\nThis is useful for product & brand design because the goal is not to escape constraints or design systems...It is to know where the system can flex and where it should stay consistent.",
+      "publishedRating": 4,
       "myNotes": [
         "Brand systems are moving from static rulebooks toward expressive, generative behavior.",
         "AI makes the gap between guidelines and lived brand expression more obvious.",
@@ -194,7 +196,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/be7dd34d-a655-4f23-8944-ca56fa1536c6/",
       "hasCaptions": true,
       "captionSample": "Cool. Um well, thanks everyone. Thanks Archie. >> Thank you. >> Um excited for this conversation. I think this is something I'm fascinated about, a topic I'm fascinated about and uh and the work that Playlab does is very fascinating to me, but let me get started with a little bit of an intro. Uh my name is Damian. Um I",
-      "publishedNote": "",
+      "publishedNote": "got bored. ",
+      "publishedRating": 0,
       "myNotes": [
         "A beginner mindset can be a deliberate creative method, not a lack of expertise.",
         "Naive questions can expose stale assumptions faster than expert polish.",
@@ -281,7 +284,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/dfb9e856-61bf-4c83-b1e9-c8a4ea45b448/",
       "hasCaptions": true,
       "captionSample": "All right. Hello everyone. And hello Rachel Charlie. Thank you for being here. Really honored to have two amazing design leaders with me today. And we're going to go into designing agents. And well before we kind of get into some of the spicy bits and or you can make your intro spicy. I was wondering if you could each ",
-      "publishedNote": "",
+      "publishedNote": "A line that I am going to use again & again -  \u201cdemo before the memo.\u201d :) We do this in our weekly team critique where the 1st few mins are reserved for silence. Thats the demo 1st approach & we are already doing it well!!! \n\nThe important question is not just what the agent can do, but who is accountable, what permissions it has, and how humans stay in control. Once I heard an engineer say, Claude did that during our team sync. \n\nOverall teams need to create the culture for designers to actually use these tools, prototype earlier and show real working things instead of over-explaining. ",
+      "publishedRating": 3,
       "myNotes": [
         "Agentic products shift interaction from direct manipulation to delegation and supervision.",
         "The interface has to show intent, progress, boundaries, and recovery paths.",
@@ -358,7 +362,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/d4cbd7f1-e157-43b3-8ac8-3a8a124c4c6c/",
       "hasCaptions": true,
       "captionSample": "Hi. Welcome everybody. >> Hi. >> Um So, my guest today is a design leader and a trained architect whose path runs through Google Creative Lab, um huge Shopify patron, and soon Hinge. And she has spent the last few years, um deep in the world of creators. And what I appreciate the most is um how do you maintain your hea",
-      "publishedNote": "",
+      "publishedNote": "I really liked her straight direct firm answering style, no bullshit big words, simple talk. Jen had a very grounded take on design leadership. She was not anti-AI or slow-moving, but she kept saying leaders should bring steadiness instead of panic. Her blunt advice was: \u201cstop freaking your\nteam out.\u201d (must watch for all design leads)\n\nA strong point she made: everyone says \u201cmove fast,\u201d but leaders need to define what kind of speed they mean. Shopify needed one kind of speed: rebuild for scale. Patreon needed another: add missing functionality quickly and learn. Hinge needs a different kind again: rethink the whole category of dating for Gen Z.\n\nShe said Hinge is not just about making a better dating app. The bigger question is the future of romance, how people come together, and how to redefine dating beyond the app pattern.\n\nI liked her point that you cannot ask a team for everything at once: rapid ideation, surprising new ideas, polished craft, and lots of shipped functionality. Leaders need to make the tradeoff explicit.\n\nShe also had a sharp point about team culture: if everyone is just nodding along, that is not a healthy signal. She wants a team that can \u201cvoice dissent\u201d and debate hard enough to create real principles.\n\nOn AI and design systems, she said design systems become even more important because they are one of the main inputs AI tools will use. The future systems role is not going away; it changes toward maintaining, structuring, and helping AI use the system correctly.\n\nOn PM/design collaboration, she said the PM and designer boundary is collapsing faster. Strong designers can already frame product opportunity, scope, constraints, and work with engineers. Strong PMs are also opening Figma and shaping ideas visually.\n\nnice leadership idea: designers already bring urgency. The leader\u2019s job is often to break things down, create principles, choose the right tools, and reduce panic.",
+      "publishedRating": 5,
       "myNotes": [
         "Acceleration changes the leadership problem: the work moves faster, but judgment still has to compound.",
         "Leaders need rituals that protect quality without turning every decision into a bottleneck.",
@@ -430,7 +435,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/702d7746-a1cf-4883-a345-467a57e8fd6d/",
       "hasCaptions": true,
       "captionSample": "All right. Hello everyone and welcome. Welcome to day two of Leadership Collective. Um really excited to be here today with Sasha who's going who is the chief technology officer as well as deputy chief executive of GovTech Singapore. And uh we have an excellent conversation today prepared to chat about some of the inte",
-      "publishedNote": "",
+      "publishedNote": "Nope! didn't finish, couldn't & won't either. ",
+      "publishedRating": 1,
       "myNotes": [
         "Public-sector design carries higher trust and access stakes than most consumer software.",
         "Digitization is not only modernization; it has to handle policy, inclusion, and service reliability.",
@@ -498,7 +504,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/2b875ae1-82ba-4c66-80ef-03e89ba25178/",
       "hasCaptions": true,
       "captionSample": "My team is in charge of prioritizing all of the important problems that designers face as well as our team. So, the coordination and collaboration layer across the platform, the video game math behind the infinite canvas, and all of the features that help product designers be successful, and then the expressive capabil",
-      "publishedNote": "",
+      "publishedNote": "Rodrigo's interview  - Page should have done the talk instead. I got bored. ",
+      "publishedRating": 1,
       "myNotes": [
         "AI product teams are designing on top of a moving substrate.",
         "Model changes can invalidate interaction assumptions, so process needs faster learning loops.",
@@ -582,7 +589,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/15ffdb69-8bd7-401f-9a6d-9fa9aea470b2/",
       "hasCaptions": true,
       "captionSample": "I'm Mark Yamamoto. Uh senior vice president of Mercari, the base in Tokyo, Japan. So, I'm very excited to be here. So, uh today in this session, uh we're going to cover the design and AI initiative that Mercari is doing. But, before jumping in detail from my end, uh allow me to uh brief introduction uh the Mercari itse",
-      "publishedNote": "",
+      "publishedNote": "Felt like a pitch for something. I could be wrong. ",
+      "publishedRating": 1,
       "myNotes": [
         "AI can shorten the distance between idea, component, and implementation, but only if the system is structured.",
         "Design systems need code-aware foundations: tokens, components, documentation, and usage patterns.",
@@ -642,7 +650,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/d942bacb-600a-437f-817a-6d61794a930d/",
       "hasCaptions": true,
       "captionSample": "Our next speaker will be Craig Lebenz, a developer relations engineer at Google. Craig's been exploring the advantages and challenges of using AI not just to generate content, but to actually generate the user interface itself. Um, please give a warm welcome to Craig. >> [clears throat] >> Hello everyone, and welcome t",
-      "publishedNote": "",
+      "publishedNote": "Gen UI talk, interesting. Still need to watch - may not watch it. ",
+      "publishedRating": 0,
       "myNotes": [
         "Apps are becoming more adaptive, contextual, and agent-shaped.",
         "The screen is still important, but it may no longer be the only center of the experience.",
@@ -704,7 +713,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/c6c9fdb6-0e45-4b0e-b966-76675517b045/",
       "hasCaptions": true,
       "captionSample": "Welcome back everyone. We've heard from so many incredible speakers at this stage and there's still a few more to go. I'm Amy, designer advocate at Figma and your community stage host and I am so excited to welcome our next speaker, Bo Wingfield. Bo will take us on a journey through a video game design system and learn",
-      "publishedNote": "",
+      "publishedNote": "Design systems talk, still need to watch - maybe. ",
+      "publishedRating": 0,
       "myNotes": [
         "Some systems earn trust through rough edges that reveal how they work.",
         "Over-polish can hide important constraints or erase useful character.",
@@ -768,7 +778,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/b2201a51-7000-4303-a371-ce00f5d9e2ed/",
       "hasCaptions": true,
       "captionSample": "Hi everyone. My name is Ryan Powell, and I lead design at Waymo. Years ago, I was riding my bike through this intersection in Chicago when a car ran a red light and hit me. So, I survived, obviously, but that moment stayed with me, and it redefined how I think about our streets. Every 26 seconds, someone else's story d",
-      "publishedNote": "",
+      "publishedNote": "Beautiful! For someone who has never had a chance to experience a driverless car (India has banned ADAS4+), this talk was an eye opener.\n\nRyan showed how Waymo designs trust through small signals: what the car shows on screen, how it uses sound, how it communicates to pedestrians, and how it explains what it is doing.\n\nHe says people do not trust autonomy because of statistics alone; they trust it when the system feels legible, calm, predictable.I loved how deeply they think about everything, even music and sound design, to make a driverless car feel less strange and more human. This is a must watch. ",
+      "publishedRating": 5,
       "myNotes": [
         "Trust in AI-heavy systems is less about exposing everything and more about communicating the right intent at the right time.",
         "Legibility means users can understand what the system is doing without becoming operators of the system.",
@@ -831,7 +842,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/a2fa6160-4f88-4215-a6e9-f91c78ee3d51/",
       "hasCaptions": true,
       "captionSample": "I have a question. How does this image make you feel? Excited? Hopeful? Maybe we're trying to manifest some of this in our future? Or maybe maybe it makes you feel a little stressed, a little anxious. Maybe this has been weighing on your mind lately. Sorry, trigger warning. Well, believe it or not, the $100 bill was al",
-      "publishedNote": "",
+      "publishedNote": "AI is a paintbrush, not a painting.\nFor brand designers, my big takeaway is: AI can help generate range, speed, unexpected directions, but trust comes from taste, constraint, context, collaboration, and craft. Yes he used those words Taste & Craft but his talk itself is nice. Must watch for Brand folks. ",
+      "publishedRating": 3,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -890,7 +902,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/8d8c083f-75c5-4595-ba5d-c8c2809ec350/",
       "hasCaptions": true,
       "captionSample": "What's up, everyone? I hope you're having a fantastic day so far. My name is Jenny and I'm on the Figma story studio team and it's a pleasure to have you here at the Maker Stage. Our next speaker is Darby Thomas, a product designer at GitHub who's here to encourage us to get a little silly, to have a little fun. How do",
-      "publishedNote": "",
+      "publishedNote": "I love Darby, she said \u201cmake the dumb thing.\u201d  My favourite thing to do because it says the thing we sometimes forget: making pointless things is not pointless if it makes people feel something. (Like this web-page for example). \n\nI think all of us MUST watch this. It is silly, but it is exactly the kind of thing that makes work feel alive. It is about making things that do not always have a clean business reason, but still\ncreate culture, memory, and energy. Darby talks about being the person who cannot turn fun off at work. If the workplace does not give you a stage, you build one. That hit hard: the point is not permission, it is making the tiny thing anyway.\n\nShe talked about GitHub as a place where weirdness is part of the brand, not something separate from it. A lot of the best GitHub energy comes from people making stickers, swag, small tools, inside jokes, strange objects, funny little artifacts that were not always officially \u201cbrand work.\u201d\n\nThe best idea: culture is not built in value slides. It is built in the bootleg art, the custom keycaps, the weird internal tools, the jokes, the small bits people remember years later.\n\nShe makes a strong case that playful work is still work. The weird stuff is not decoration. It tells people what it actually feels like to work somewhere.\n\nFor product designers, this is a reminder to make interfaces and tools feel more human, not just more efficient. For brand designers, it is a reminder that brand lives in the unofficial things people make, remix, share, and obviously, loveeee.\n",
+      "publishedRating": 5,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -948,7 +961,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/404d5692-4463-4304-b74c-723a71e491a1/",
       "hasCaptions": false,
       "captionSample": "",
-      "publishedNote": "",
+      "publishedNote": "Mostly talks about why dark mode is better. good design should emit as little light as possible. OK! ",
+      "publishedRating": 1,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1011,7 +1025,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/2bb4e5de-dbaf-47c5-8c12-b58e5728ab62/",
       "hasCaptions": true,
       "captionSample": "Well, hello. Um, welcome to our final session of talks for today on the mezzanine stage. If we haven't met yet, I'm Rachel. I'm on the engineering design systems team at Figma. >> And I'm Megan. I'm on the club jewels team at Figma. We're your host for the mezzanine stage today. We're excited for this last session, but",
-      "publishedNote": "",
+      "publishedNote": "Talks about eVals, which honestly was a lil heavy for 1st viewing but then I understood what is saying. if designers do not help define what good means, the model will optimize for someone else\u2019s idea of quality. AI evals are how teams decide whether an AI product is actually good.\n\nSetor\u2019s point was that \u201cgood\u201d should not be owned only by engineering. Designers and researchers need to help define the rubric, because quality depends on real user needs, behavior, context, and trust.\n\nUX evals matter because AI can look technically correct but still fail for the person using it.",
+      "publishedRating": 4,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1070,7 +1085,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/2327c9de-d189-4b98-b49c-79bffa38b723/",
       "hasCaptions": false,
       "captionSample": "",
-      "publishedNote": "",
+      "publishedNote": "He talks about music, i think. I dosed off. ",
+      "publishedRating": 1,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1135,7 +1151,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/2327c9de-d189-4b98-b49c-79bffa38b723/",
       "hasCaptions": false,
       "captionSample": "",
-      "publishedNote": "",
+      "publishedNote": "I liked seeing how much process sits behind work that looks effortless at the end. The learning for me: strong creative direction is not one big idea, it is many small decisions, references, constraints, tests, and edits that slowly become a system.\n\nAlso, \u201cfinished\u201d does not mean fixed. The best brand/design work keeps evolving across formats, campaigns, screens...& maybe even culture. ",
+      "publishedRating": 4,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1199,7 +1216,8 @@ window.CONFIG_2026_DATA = {
       "agendaUrl": "https://config.figma.com/san-francisco/session/ace52d61-6725-4338-80c9-cd8b0e8757e4/",
       "hasCaptions": true,
       "captionSample": "Next up, we'll hear how to stop gatekeeping and managing systems and how to start nurturing culture instead. Please welcome Lauren to the stage. >> What's up, Config? >> [applause] >> I love this Britney Spears mic, but I kind of wish that I had like a handheld mic with a cable so I could like do some mic twirls while ",
-      "publishedNote": "",
+      "publishedNote": "Deviation is THE point, it always was since all component are breakable. Josh often says this to me. \n\nLauren builds design system at experdia, drobox & cashapp (yesss!!). Now she is at Mercury creating design systems. She says we have started measuring outputs in number of PRs vs Craft (ouch!). \n\nI loved her punk analogy (a punk who shows up on time is in my twitter bio). Lauren says the system is the venue and product teams are the bands & no one tells a band what to play. \nMy fav line - AI is our xerox machine. a strong design system should lower the floor and raise the ceiling, not freeze everyone into one way of working. We're seeing this in our own work where AI gives more people the means of production, so gatekeeping is a failed state. \n\nControl is at odds with innovation. Stop thinking about building a system and think about building a scene. You build it, hold it open & then you let it break into whatever comes next because nothing in punk is special. A punk mindset is a refusal to accept the way things have to...Keep pushing on craft, show people what great looks like and stay open to how things evolve. \n\n",
+      "publishedRating": 5,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1268,6 +1286,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1341,6 +1360,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1400,6 +1420,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1458,6 +1479,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1518,6 +1540,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1578,6 +1601,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1649,6 +1673,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1721,6 +1746,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1808,6 +1834,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1881,6 +1908,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -1940,6 +1968,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2005,6 +2034,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2063,6 +2093,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2135,6 +2166,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2191,6 +2223,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2248,6 +2281,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2332,6 +2366,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2390,6 +2425,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2449,6 +2485,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2509,6 +2546,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2568,6 +2606,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2629,6 +2668,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2687,6 +2727,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2756,6 +2797,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2815,6 +2857,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2884,6 +2927,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -2942,6 +2986,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3000,6 +3045,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3094,6 +3140,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3150,6 +3197,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3208,6 +3256,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3269,6 +3318,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3327,6 +3377,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3383,6 +3434,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3442,6 +3494,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3537,6 +3590,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3596,6 +3650,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3654,6 +3709,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3725,6 +3781,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3783,6 +3840,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3842,6 +3900,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3913,6 +3972,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -3983,6 +4043,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4043,6 +4104,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4113,6 +4175,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4183,6 +4246,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4254,6 +4318,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4312,6 +4377,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4397,6 +4463,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4469,6 +4536,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4554,6 +4622,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4612,6 +4681,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4684,6 +4754,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4743,6 +4814,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4812,6 +4884,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4880,6 +4953,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -4940,6 +5014,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5024,6 +5099,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5086,6 +5162,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5157,6 +5234,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5222,6 +5300,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5295,6 +5374,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5357,6 +5437,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5429,6 +5510,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5503,6 +5585,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5559,6 +5642,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."
@@ -5616,6 +5700,7 @@ window.CONFIG_2026_DATA = {
       "hasCaptions": false,
       "captionSample": "",
       "publishedNote": "",
+      "publishedRating": 0,
       "myNotes": [
         "AI-assisted triage from official title, agenda description, and tags.",
         "Watch before treating this as a personal learning note."

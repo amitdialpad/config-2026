@@ -2,6 +2,7 @@ const data = window.CONFIG_2026_DATA;
 
 const $ = (selector) => document.querySelector(selector);
 let activeFilter = 'All';
+const videosById = new Map(data.videos.map((video) => [video.videoId, video]));
 
 function escapeHtml(value) {
   return String(value || '').replace(/[&<>"']/g, (char) => ({
@@ -57,7 +58,9 @@ function ratingKey(videoId) {
 }
 
 function ratingValue(videoId) {
-  const value = Number(storage.get(ratingKey(videoId)) || 0);
+  const stored = storage.get(ratingKey(videoId));
+  const fallback = videosById.get(videoId)?.publishedRating || 0;
+  const value = Number(stored === null || stored === '' ? fallback : stored);
   return Number.isInteger(value) && value >= 1 && value <= 5 ? value : 0;
 }
 
