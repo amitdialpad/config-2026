@@ -1,0 +1,19 @@
+app.js
+  s_44b56e63fa3788::t_63c9192e754b99 5,123-179,184,188-189,195,203,211,218-222,337-338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "735fb2c6a7c59484d57a6fbfdefe4bc46a805bb5",
+  "prompts": {},
+  "sessions": {
+    "s_44b56e63fa3788": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f11c2-187e-7241-b6a4-c01dca1dfe54",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Amit Ayre <amit.ayre@dialpad.com>"
+    }
+  }
+}
