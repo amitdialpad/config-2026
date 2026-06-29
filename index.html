@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Config 2026 Video Notes</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Config 2026</p>
+        <h1>My notes</h1>
+      </div>
+      <a class="header-playlist-link" href="https://www.youtube.com/playlist?list=PLXDU_eVOJTx6erPKfFHtCNbyCmcCn4zrp" target="_blank" rel="noopener noreferrer">Open playlist</a>
+    </header>
+
+    <main>
+      <nav class="tag-bar" aria-label="Note filters">
+        <button type="button" class="tag-filter is-active" data-filter="All">All</button>
+        <button type="button" class="tag-filter" data-filter="My Favourites">My Favourites</button>
+        <button type="button" class="tag-filter" data-filter="Product designers">Product designers</button>
+        <button type="button" class="tag-filter" data-filter="Brand designers">Brand designers</button>
+        <button type="button" class="tag-filter" data-filter="Design system">Design system</button>
+        <button type="button" class="tag-filter" data-filter="Design leads">Design leads</button>
+        <button type="button" class="tag-filter" data-filter="AI workflows">AI workflows</button>
+        <button type="button" class="tag-filter" data-filter="Research/content">Research/content</button>
+        <div class="view-toggle" aria-label="View options">
+          <button type="button" class="view-button is-active" data-view="list" aria-label="List view" aria-pressed="true">
+            <span class="list-icon" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="view-button" data-view="grid" aria-label="Grid view" aria-pressed="false">
+            <span class="grid-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+      <section class="index-section">
+        <div class="video-index" id="video-index"></div>
+        <div class="video-grid" id="video-grid" hidden></div>
+      </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
